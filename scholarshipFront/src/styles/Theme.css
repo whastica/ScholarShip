@@ -1,0 +1,70 @@
+:root {
+  /* ==================== BRAND / ACCENTS ==================== */
+  --primary: #FFD700;          /* dorado principal para títulos y acentos */
+  --primary-light: #FFE066;    /* dorado claro para degradados y hover */
+  --primary-dark: #B38F00;     /* dorado oscuro para bordes o hover */
+
+  --secondary: #1f2937;        /* gris oscuro para elementos secundarios */
+  --secondary-light: #374151;  /* gris intermedio */
+  --secondary-dark: #111827;   /* gris muy oscuro */
+
+  /* ==================== STATES ==================== */
+  --success: #22c55e;
+  --success-light: #86efac;
+  --success-dark: #15803d;
+
+  --warning: #f59e0b;
+  --warning-light: #fcd34d;
+  --warning-dark: #b45309;
+
+  --danger: #ef4444;
+  --danger-light: #fca5a5;
+  --danger-dark: #b91c1c;
+
+  /* ==================== NEUTRALS ==================== */
+  --surface: #121212;           /* fondo principal negro */
+  --surface-alt: #1e1e1e;       /* fondos secundarios de cards */
+  --text: #ffffff;               /* texto principal blanco */
+  --text-light: #d4d4d4;        /* texto secundario gris claro */
+  --border: #333333;             /* bordes suaves */
+}
+
+/* ==================== MODO OSCURO ==================== */
+.dark {
+  --primary: #FFD700;
+  --primary-light: #FFE066;
+  --primary-dark: #B38F00;
+
+  --secondary: #0f0f0f;
+  --secondary-light: #1a1a1a;
+  --secondary-dark: #111111;
+
+  --surface: #121212;
+  --surface-alt: #1e1e1e;
+  --text: #ffffff;
+  --text-light: #cbd5e1;
+  --border: #444444;
+}
+
+/* ==================== UTILITIES RÁPIDOS ==================== */
+/* Fondos */
+.bg-surface { background-color: var(--surface); }
+.bg-surface-alt { background-color: var(--surface-alt); }
+.bg-primary { background-color: var(--primary); }
+
+/* Texto */
+.text-base { color: var(--text); }
+.text-light { color: var(--text-light); }
+.text-primary { color: var(--primary); }
+
+/* Bordes */
+.border-base { border-color: var(--border); }
+.border-primary { border-color: var(--primary); }
+
+/* Gradientes rápidos */
+.gradient-primary { background: linear-gradient(to right, var(--primary-light), var(--primary-dark)); }
+.gradient-primary-text {
+  background: linear-gradient(to right, var(--primary-light), var(--primary-dark));
+  -background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
